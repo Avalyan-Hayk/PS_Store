@@ -639,6 +639,10 @@ footer{
     header>.nav label{
         display: flex;
     }
+    
+    .topgamesconteyner,.newgamesconteyner {
+        padding:50px 0;
+    }
     #menu:checked~.mobilemenu{
         height: 450px;
         padding: 20px;

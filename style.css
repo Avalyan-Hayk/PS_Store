@@ -1,0 +1,741 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+}
+:root{
+    --main-color:#0070CC;
+}
+header{
+    box-shadow: 0 15px 20px rgba(0, 0, 0, 0.088);
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 99999;
+}
+.mobilemenu{
+    position: absolute;
+    right: 0;
+    padding: 20px;
+    top: 100%;
+    transition: .4s;
+    flex-direction: column;
+    width: 400px;
+    justify-content: center;
+    align-items: start;
+    display: none;
+    background-color: black;
+
+    .navbar>ul{
+        margin-top: 20px;
+        flex-direction: column;
+        gap: 25px;
+    }
+}
+#menu{
+    display: none;
+}
+header>.nav label{
+    display: none;
+}
+.logodiv{
+    height: 30px;
+    padding: 0 15px;
+    background-color: black;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.sony{
+    width: 80px;
+}
+.img{
+    width: 167.33px;
+    height: 30.33px;
+
+}
+.banner{
+    padding: 100px 0 0 0;
+}
+.banner>img{
+    width: 100%;
+}
+.banner2{
+    width: 100%;
+}
+.logo{
+    font-size: 30px;
+    color: blue;
+}
+.navbar>ul>li>a{
+    text-decoration: none;
+    color: gray;
+}
+.navbar>ul>li>a:hover{
+    color: blue;
+}
+.navbar>ul{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    list-style: none;
+}
+.navbar2>ul{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+}
+.sbutton{
+    background: var(--main-color);
+    color: white;
+    width: 80px;
+    height: 35px;
+    border-radius: 30px;
+    cursor: pointer;
+    border: none;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+.nav2{
+    display: flex;
+    justify-content: center;
+}
+.search{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.navbar2>ul>li>a{
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    color: black;
+    border: none;
+}
+.mobilemenu .navbar2>ul>li>a{
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    color: rgb(255, 255, 255);
+    border: none;
+}
+.navbar2>ul>li>a:hover{
+   background-color: rgba(128, 128, 128, 0.23);
+}
+.searchform{
+    display: flex;
+    justify-content: center;
+    height: 40px;
+
+    input{
+        padding: 10px 20px;
+        border: 1px solid black;
+         outline: none;
+         height: 100%;
+    }
+    button{
+        height: 100%;
+        width: 50px;
+        background-color: #0070CC;
+        color: white;
+        text-align: center;
+        font-size: 16px;
+        border: 1px solid black;
+        cursor: pointer;
+    }
+}
+.logo_nav{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.navbar3>ul>li>a{
+    text-decoration: none;
+    color: black;
+    font-size: 35px;
+    margin-left: 50px;
+    top: 0;
+}
+.span{
+    color: gray;
+    padding: 0;
+}
+.Save_now{
+    display: flex;
+    justify-content: end;
+    margin-right: 50px;
+}
+.signbutton{
+    background: var(--main-color);
+    color: white;
+    width: 100px;
+    height: 50px;
+    border-radius: 30px;
+    cursor: pointer;
+    border: none;
+    top: 0;
+    position: relative;
+}
+.signbutton:before{
+    position: absolute;
+    inset: 0;
+    content: '';
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.445);
+    transition: .3s;
+    opacity: 0;
+}
+.signbutton:hover:before{
+    opacity: 1;
+    cursor: pointer;
+}
+.banner_text{
+    width: 100%;
+    display: flex;
+    padding: 20px;
+    align-items: start;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 15px 20px rgba(0, 0, 0, 0.088);
+    top: 0;
+
+    
+
+    div{
+        display: flex;
+        flex-direction: column;
+        h1{
+            font-weight: 100;
+        }
+    }
+}
+
+.topgamesconteyner{
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.gamebox{
+    display: flex;
+    gap: 30px;
+    padding: 15px;
+    border-radius: 30px;    
+    justify-content: center;
+}
+.gamebox div{
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+.gamebox div::before{
+    position: absolute;
+    inset: 0;
+    content: '';
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.445);
+    transition: .3s;
+    opacity: 0;
+}
+.gamebox div:hover:before{
+    opacity: 1;
+    cursor: pointer;
+}
+.h2{
+    font-weight: 100;
+}
+.product{
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    position: relative;
+    border-radius: 24px;
+    box-shadow:  0 0 20px rgba(0, 0, 0, 0.169);
+}
+.product img{
+    width: 100%;
+    border-radius: 16px;
+    padding: 1px;
+    border: 3px solid transparent;
+    transition: .5s;
+    position: relative;
+}
+.product::before{
+    content: '';
+    z-index: 3;
+    width: 90%;
+    height: 255px;
+    border-radius: 16px;
+    position: absolute;
+    inset: 0;
+    top: 5%;
+    left: 5%;
+    background-color: black;
+    opacity: 0;
+    transition: .5s;
+}
+.product:hover.product img{
+    border-color: black;
+}
+.product:hover::before{
+    opacity: .5;
+}
+.product_info{
+    display: flex;
+    flex-direction: column;
+}
+
+.topgamebox{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 15px;
+}
+.newgamesconteyner{
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.newgamestitle{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+.newgamestitle>button{
+    border: none;
+    color: blue;
+    background-color: white;
+}
+.newgamebox{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 20px;
+}
+.preordersconteyner{
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.preorderstitle{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+.preordersbox{
+    padding: 50px 20px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 20px;
+}
+.preorderstitle>button{
+    border: none;
+    color: blue;
+    background-color: white;
+}
+span{
+    color: gray;
+    display: flex;
+    flex-wrap: nowrap;
+}
+.learnbutton{
+    background-color: rgb(2, 81, 178);
+    color: white;
+    width: 80px;
+    height: 35px;
+    border-radius: 30px;
+    cursor: pointer;
+    border: none;
+}
+.lbutton{
+    display: flex;
+    justify-content: end;
+}
+.banner2>img{
+    width: 100%;
+}
+.banner_text2{
+    width: 100%;
+    color: rgba(0, 0, 0, 0.515);
+    box-shadow: 0 15px 20px rgba(0, 0, 0, 0.088);
+    display: flex;
+    padding: 20px;
+    gap: 15px;
+    align-items: start;
+    justify-content: space-between;
+    flex-direction: column;
+    top: 0;
+}
+.category_box{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    padding: 40px;
+}
+.category_box div{
+    width: 400px;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.category_box div img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.category_box div:before{
+    position: absolute;
+    inset: 0;
+    content: '';
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.445);
+    transition: .3s;
+    opacity: 0;
+}
+.category_box div:hover:before{
+    opacity: 1;
+    cursor: pointer;
+}
+footer{
+    padding: 50px 30px;
+    background: var(--main-color);
+}
+
+.footer_links{
+   color: white;
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+}
+.footer_links>div>h2{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    gap: 15px;
+}
+.footer_links>div>h2>i{
+    font-size: 50px;
+}
+.footer_links>div>ul{
+    list-style: none;
+    padding: 15px 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.footer_links>div>ul>li>a{
+    text-decoration: none;
+    color: white;
+}
+.end_div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.end_div>img{
+    height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: end;
+}
+.end_div>h3{
+    color: white;
+    display: flex;
+}
+@media(min-width:1200px) and (max-width:1440px){
+    .category_box div{
+        width: 300px;
+    }
+    .gamebox{
+        flex-wrap: wrap;
+    }
+    .gamebox div{
+        width: 500px;
+    }
+}
+@media(min-width:1200px) and (max-width:1400px){
+    .navbar>ul{
+        gap: 20px;
+    }
+    .gamebox{
+       flex-wrap: wrap; 
+    }
+    .category_box div{
+        width: 300px;
+    }
+}
+@media(min-width:1024px) and (max-width:1200px){
+    .navbar>ul{
+        gap: 15px;
+    }
+    .gamebox div{
+        width: 300px;
+    }
+}
+@media(min-width:768px) and (max-width:1024px){
+    header>.nav label{
+        display: flex;
+    }
+    #menu:checked~.mobilemenu{
+        height: 450px;
+        padding: 20px;
+    }
+    header>.nav{
+        position: relative;
+    }
+    header>.nav>nav{
+        display: none;
+    }
+    header>.nav>.search{
+        display: none;
+    }
+    .mobilemenu{
+        display: flex;
+        height: 0;
+        padding: 0 20px;
+        overflow: hidden;
+    }
+    .mobilemenu .navbar2 ul{
+        flex-direction: column;
+    }
+ 
+    .gamebox{
+       display: flex;
+       flex-wrap: wrap;
+    }
+    .gamebox>div{
+        width: 350px;
+    }
+    .topgamebox{
+        display: flex;
+        flex-wrap: wrap;
+        padding: 0 55px;
+    }
+    .topgamebox>div{
+        width: 300px;
+        height: auto;
+    }
+    .newgamebox{
+        display: flex;
+        flex-wrap: wrap;
+        padding: 0 40px;
+    }
+    .newgamebox>div{
+        width: 300px;
+        height: auto;
+    }
+    .preordersbox{
+        display: flex;
+        flex-wrap: wrap;
+        padding: 0 55px;
+    }
+    .preordersbox>div{
+        width: 300px;
+    }
+    .category_box{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .category_box>div{
+        width: 300px;
+    }
+}
+@media(min-width:552px) and (max-width:768px){
+    header>.nav label{
+        display: flex;
+    }
+    #menu:checked~.mobilemenu{
+        height: 450px;
+        padding: 20px;
+    }
+    header>.nav{
+        position: relative;
+    }
+    header>.nav>nav{
+        display: none;
+    }
+    header>.nav>.search{
+        display: none;
+    }
+     .mobilemenu .navbar2 ul{
+        flex-direction: column;
+    }
+       .navbar2 ul{
+        width: 400px;
+        justify-content: start;
+        overflow-x: scroll;
+    }
+    .mobilemenu{
+        display: flex;
+        height: 0;
+        padding: 0 20px;
+        overflow: hidden;
+    }
+    .gamebox{
+       display: flex;
+       flex-wrap: wrap;
+    }
+    .gamebox div{
+        width: 300px;
+        height: 300px;
+    }
+    .topgamebox{
+        display: flex;
+        flex-wrap: wrap;
+        padding: 0 40px;
+    }
+    .topgamebox>div{
+        width: 200px;
+    }
+    .newgamebox{
+        display: flex;
+        flex-wrap: wrap;
+        padding: 0 40px;
+    }
+    .newgamebox>div{
+        width: 200px;
+    }
+    .preordersbox{
+        display: flex;
+        flex-wrap: wrap;
+        padding: 0 40px;
+    }
+    .preordersbox>div{
+        width: 200px;
+    }
+    .category_box{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .category_box>div{
+        width: 200px;
+    }
+    .footer_links{
+        flex-wrap: wrap;
+    }
+}
+@media(max-width:552px){
+    header>.nav label{
+        display: flex;
+    }
+    #menu:checked~.mobilemenu{
+        height: 450px;
+        padding: 20px;
+    }
+    header>.nav{
+        position: relative;
+    }
+    header>.nav>nav{
+        display: none;
+    }
+    header>.nav>.search{
+        display: none;
+    }
+     .mobilemenu .navbar2 ul{
+        flex-direction: column;
+    }
+    .logo_nav{
+        flex-direction: column;
+        align-items: start;
+    }
+       .navbar2 ul{
+        width: 350px;
+        transform: translateX(20px);
+        overflow: hidden;
+        justify-content: start;
+        overflow-x: scroll;
+    }
+    .mobilemenu{
+        width: 100%;
+        display: flex;
+        height: 0;
+        padding: 0 20px;
+        z-index: 20;
+        overflow: hidden;
+    }
+    .gamebox{
+       display: flex;
+       flex-wrap: wrap;
+    }
+    .gamebox div{
+        width: 300px;
+        height: 300px;
+    }
+    .topgamebox{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0 0px;
+    }
+    .topgamebox>div{
+        width: 180px;
+        padding: 7px;
+    }
+    .newgamebox{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0 0px;
+    }
+    .newgamebox>div{
+        width: 180px;
+        padding: 7px;
+    }
+    .preordersbox{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 0 0px;
+    }
+    .product::before{
+        height: 150px;
+    }
+    .preordersbox>div{
+        width: 180px;
+        padding: 7px;
+    }
+    .category_box{
+        display: flex;
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+    .category_box>div{
+        width: 200px;
+    }
+    .footer_links{
+        flex-wrap: wrap;
+    }
+    .category_box>div{
+        width: 180px;
+    }
+
+    .banner>img{
+        height: 200px;
+        object-fit: cover;
+    }
+    .banner2>img{
+        height: 200px;
+        object-fit: cover;
+    }
+}
